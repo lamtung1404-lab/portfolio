@@ -79,6 +79,9 @@ nav a:hover,nav a:focus-visible{color:var(--ink)}
 .tasks p{font-size:15px;color:var(--mute);margin-top:4px}
 .aiw .tag{color:var(--acc)}
 .aiw .head p{color:var(--mute)}
+.tasks ul{margin:6px 0 0;padding-left:18px;font-size:15px;color:var(--mute);line-height:1.45}
+.tasks li{margin-top:6px}
+.tasks li::marker{color:var(--acc)}
 
 .qg{background:var(--red);color:var(--cream)}
 .qg .tag{color:#f0b48f}
@@ -178,16 +181,15 @@ nav a:hover,nav a:focus-visible{color:var(--ink)}
 </div></section>
 
 <section class="aiw" id="ung-dung-ai"><div class="wrap">
-<div class="head"><div><p class="tag">Ứng dụng AI</p><h2>AI ở từng khâu làm video, tôi duyệt bản cuối</h2></div>
-<p>Kênh Built in Parts là ví dụ: 55 video 3D trong 20 ngày do một mình tôi làm, nhờ quy trình có AI từ kịch bản đến báo cáo số liệu.</p></div>
-<div class="facts" style="margin-top:28px"><div><b>55 video 3D</b>trong 20 ngày, một người làm</div><div><b>5 ngôn ngữ</b>phụ đề cho mỗi video</div><div><b>Mỗi sáng</b>tự có báo cáo số liệu kênh</div></div>
+<div class="head"><div><p class="tag">Ứng dụng AI</p><h2>AI trong sản xuất nội dung, edit video và quản lý mạng xã hội</h2></div>
+<p>Tôi dùng AI ở cả Quán Gánh lẫn kênh riêng, từ lên ý tưởng đến báo cáo. AI làm phần việc lặp lại, tôi quyết định hướng đi và duyệt bản cuối.</p></div>
+<div class="facts" style="margin-top:28px"><div><b>55 video 3D</b>trong 20 ngày, một người làm</div><div><b>Hàng trăm clip</b>quay gốc của Quán Gánh được AI xem và phân loại</div><div><b>Mỗi sáng</b>có báo cáo số liệu tự động</div></div>
 <div class="tasks">
-<div><h3>Ý tưởng và kịch bản</h3><p>Claude, ChatGPT: lên ý tưởng, viết nháp kịch bản, đối chiếu nguồn cho từng dữ kiện. Tôi chọn hướng và sửa bản cuối.</p></div>
-<div><h3>Hình ảnh và 3D</h3><p>AI viết code dựng cảnh 3D trong Blender theo shot plan của tôi; Midjourney cho ảnh concept, nhân vật.</p></div>
-<div><h3>Giọng đọc và phụ đề</h3><p>ElevenLabs đọc lời, tách mốc thời gian từng chữ để khớp hình; phụ đề Tây Ban Nha, Bồ Đào Nha, Pháp, Đức, Ý.</p></div>
-<div><h3>Đăng bài và bình luận</h3><p>Trợ lý AI chạy theo lịch: kiểm tra bài đã lên, đăng bình luận đầu, trả lời bình luận theo giọng của kênh.</p></div>
-<div><h3>Số liệu và báo cáo</h3><p>Mỗi sáng tự lấy số Facebook, YouTube, viết báo cáo điểm mạnh, điểm yếu và đề xuất cho video kế tiếp.</p></div>
-<div><h3>Kho source</h3><p>Phân loại hàng trăm cảnh quay của Quán Gánh theo cơ sở, món, loại cảnh và mức dùng được, để dựng video mới nhanh hơn.</p></div>
+<div><h3>Lên ý tưởng</h3><ul><li>Quán Gánh: gợi ý góc nội dung theo dịp và mùa (Trung thu, 20/10, tiệc cuối năm, trời lạnh), theo những gì khách hay hỏi.</li><li>Kênh riêng: AI đề xuất và phản biện chủ đề, lọc lại bằng số liệu các video trước.</li></ul></div>
+<div><h3>Sản xuất nội dung</h3><ul><li>Viết kịch bản, caption, tiêu đề, hashtag bằng Claude, ChatGPT; dữ kiện nào cũng đối chiếu nguồn.</li><li>Giọng đọc AI (ElevenLabs), phụ đề 5 ngôn ngữ.</li><li>Hình 3D: AI viết code dựng cảnh trong Blender; Midjourney làm ảnh concept.</li></ul></div>
+<div><h3>Edit video</h3><ul><li>Quán Gánh: AI xem từng clip quay gốc, chấm mức dùng được, gợi ý đoạn 4–8 giây đẹp nhất và lập mục lục source để chọn cảnh nhanh.</li><li>Một video ra nhiều bản: có chữ và không chữ, có và không hiệu ứng âm thanh, kèm 3 phương án ảnh bìa để chọn.</li><li>Khớp hình với từng chữ của lời đọc; kiểm tra khung hình trước khi xuất.</li></ul></div>
+<div><h3>Quản lý mạng xã hội</h3><ul><li>Lên lịch đăng cho nhiều kênh cùng lúc; AI soạn caption và bình luận đầu.</li><li>Trả lời bình luận theo giọng thương hiệu.</li><li>Quán Gánh: hai kênh TikTok đăng hằng ngày.</li></ul></div>
+<div><h3>Tự động hoá quy trình</h3><ul><li>Mỗi sáng tự lấy số liệu Facebook, YouTube, TikTok; AI viết báo cáo điểm mạnh, điểm yếu và đề xuất video kế tiếp.</li><li>Trợ lý AI chạy theo lịch: kiểm tra bài đã lên, đăng bình luận đầu, báo khi một khâu bị trễ.</li></ul></div>
 </div>
 </div></section>
 
@@ -237,7 +239,7 @@ nav a:hover,nav a:focus-visible{color:var(--ink)}
 <li>Video cao nhất: 2 triệu lượt xem trên Facebook, 1,3 triệu trên TikTok, 1 triệu trên Instagram.</li></ul></div>
 </div>
 <div class="side">
-<h3>Kỹ năng</h3><ul><li>Quản lý kênh TikTok, Facebook, Instagram, YouTube</li><li>Ứng dụng AI vào kịch bản, hình ảnh, giọng đọc, báo cáo</li><li>Lên ý tưởng, viết kịch bản video ngắn</li><li>Quay, dẫn hình, dựng video dọc</li><li>Dựng cảnh 3D, bản đồ động</li><li>Âm thanh, phụ đề nhiều ngôn ngữ</li><li>Ảnh bìa, caption, lịch đăng</li><li>Đọc số liệu Facebook, TikTok, Instagram, YouTube</li></ul>
+<h3>Kỹ năng</h3><ul><li>Quản lý kênh TikTok, Facebook, Instagram, YouTube</li><li>Ứng dụng AI vào lên ý tưởng, sản xuất nội dung, edit video, quản lý mạng xã hội, tự động hoá</li><li>Lên ý tưởng, viết kịch bản video ngắn</li><li>Quay, dẫn hình, dựng video dọc</li><li>Dựng cảnh 3D, bản đồ động</li><li>Âm thanh, phụ đề nhiều ngôn ngữ</li><li>Ảnh bìa, caption, lịch đăng</li><li>Đọc số liệu Facebook, TikTok, Instagram, YouTube</li></ul>
 <h3>Công cụ</h3><ul><li>CapCut, Adobe After Effects, Blender</li><li>Google Earth Studio</li><li>AI: Claude, ChatGPT, Codex, ElevenLabs, Midjourney</li></ul>
 <h3>Học vấn</h3><ul><li>Đại học Thương mại, Marketing</li></ul>
 <h3>Ngôn ngữ</h3><ul><li>Tiếng Việt: bản ngữ</li><li>Tiếng Anh: giao tiếp, viết kịch bản</li></ul>
