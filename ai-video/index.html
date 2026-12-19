@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lâm Mạnh Tùng, AI video creator and editor: faceless explainer videos with AI-assisted visuals, English AI voice-over and retention-driven editing.">
+<title>Lâm Mạnh Tùng · AI Video Creator & Editor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..115,400..700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f141d);--ink:light-dark(#121a29,#eef1f5);--mute:light-dark(#4a5563,#aab4c2);--line:light-dark(#e3e6ea,#263041);--card:light-dark(#f4f5f7,#171e2a);--acc:#e8662a;--red:#7b1e1e;--cream:#f4efe6;--navy:#121a29}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip;font-variant-numeric:lining-nums}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+a{color:inherit}
+img{display:block;max-width:100%}
+h1,h2,h3{font-stretch:110%;font-weight:600;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,7vw,64px)}
+h2{font-size:clamp(30px,4.6vw,46px)}
+h3{font-size:21px;letter-spacing:-.01em;line-height:1.25}
+p{margin:0;text-wrap:pretty}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:22px;align-items:center;height:56px;overflow-x:auto;white-space:nowrap}
+nav b{font-stretch:110%;margin-right:auto;font-size:17px}
+nav a{text-decoration:none;font-size:15px;color:var(--mute);padding:12px 0}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+@media(max-width:700px){nav b{display:none}}
+
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px;align-items:center}
+.role{font-size:20px;color:var(--acc);font-weight:600;margin-top:12px}
+.sum{font-size:18px;color:var(--mute);margin-top:18px;max-width:62ch}
+.hero img{width:100%;max-width:400px;aspect-ratio:1;object-fit:cover;border-radius:24px;justify-self:end}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:30px}
+.kpi div{border-top:2px solid var(--ink);padding-top:10px;font-size:14px;color:var(--mute);line-height:1.35}
+.kpi b{display:block;font-size:clamp(24px,3.4vw,34px);font-weight:600;font-stretch:108%;letter-spacing:-.02em;color:var(--ink);line-height:1.15}
+.mail{display:inline-flex;gap:10px;align-items:center;margin-top:28px;font-size:18px;font-weight:600;text-decoration:none;border-bottom:3px solid var(--acc);padding-bottom:4px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero img{justify-self:start;max-width:220px;order:-1}}
+
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px 48px;flex-wrap:wrap}
+.head p{max-width:520px;font-size:17px}
+.tag{font-size:15px;font-weight:600;margin-bottom:10px}
+.facts{display:flex;gap:36px;flex-wrap:wrap}
+.facts div{font-size:14px;line-height:1.35}
+.facts b{display:block;font-size:34px;font-weight:600;font-stretch:108%;letter-spacing:-.02em;line-height:1.15}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:18px;margin-top:34px}
+.vid{display:block;text-decoration:none;color:inherit;border-radius:14px;outline-offset:4px}
+.vid .pic{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:9/16;background:#0002}
+.vid img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.vid:hover img{transform:scale(1.04)}
+.vid .pic::after{content:"";position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:#0009 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l9 5-9 5z' fill='white'/%3E%3C/svg%3E") center/30px no-repeat;transition:transform .2s}
+.vid:hover .pic::after{transform:scale(1.1)}
+.vid .plat{position:absolute;left:10px;top:10px;z-index:1;background:#fff;color:#121a29;font-size:13px;font-weight:600;padding:3px 9px;border-radius:5px}
+.vid b{display:block;margin-top:12px;font-size:26px;font-weight:600;font-stretch:108%;letter-spacing:-.02em;line-height:1.1}
+.vid b small{font-size:14px;font-weight:400;letter-spacing:0;font-stretch:100%;opacity:.75}
+.vid span{display:block;font-size:15px;line-height:1.38;margin-top:4px;opacity:.85}
+.vid .open{display:inline-block;margin-top:6px;font-size:14px;font-weight:600;color:var(--acc);opacity:1}
+@media(prefers-reduced-motion:reduce){.vid img,.vid .pic::after{transition:none}}
+
+.mxh{background:var(--card)}
+.mxh .tag{color:var(--acc)}
+.mxh .head p{color:var(--mute)}
+.plats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:34px}
+.plats article{background:var(--bg);border-radius:14px;padding:20px 20px 12px;border-top:4px solid var(--acc)}
+.plats h3{font-size:19px}
+.plats b{display:block;font-size:30px;font-weight:600;font-stretch:108%;letter-spacing:-.02em;line-height:1.15;margin-top:12px}
+.plats .lb{font-size:14px;color:var(--mute);line-height:1.35}
+.plats ul{list-style:none;margin:14px 0 0;padding:0;font-size:15px;line-height:1.4}
+.plats li{padding:8px 0;border-top:1px solid var(--line)}
+.plats li a{font-weight:600}
+.tasks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 36px;margin-top:48px}
+.tasks div{border-top:2px solid var(--acc);padding-top:12px}
+.tasks h3{font-size:18px}
+.tasks p{font-size:15px;color:var(--mute);margin-top:4px}
+.aiw .tag{color:var(--acc)}
+.aiw .head p{color:var(--mute)}
+.tasks ul{margin:6px 0 0;padding-left:18px;font-size:15px;color:var(--mute);line-height:1.45}
+.tasks li{margin-top:6px}
+.tasks li::marker{color:var(--acc)}
+
+.qg{background:var(--red);color:var(--cream)}
+.qg .tag{color:#f0b48f}
+.qg .head p{color:#ecdcca}
+.qg .vid .open{color:#ffc79f}
+.pills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin-top:44px;border-top:1px solid #ffffff33;padding-top:26px}
+.pills h3{font-size:18px}
+.pills p{font-size:15px;color:#ecdcca;margin-top:4px}
+.qg .links{margin-top:26px;font-size:15px;color:#ecdcca}
+.qg .links a{color:#fff;font-weight:600}
+
+.bds{background:var(--navy);color:#eef1f5}
+.bds .tag{color:var(--acc)}
+.bds .head p{color:#cfd8e6}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:40px;margin-top:34px}
+.proj .ph{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.proj .ph img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px}
+.proj h3{margin-top:18px}
+.proj p{color:#cfd8e6;font-size:16px;margin-top:6px}
+.btn{display:inline-block;margin-top:16px;background:var(--acc);color:#fff;font-weight:600;text-decoration:none;padding:12px 22px;border-radius:8px;min-height:44px}
+.btn:focus-visible,.vid:focus-visible{outline:3px solid var(--acc)}
+
+.own .tag{color:var(--acc)}
+.own .head p{color:var(--mute)}
+.plat-row{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:32px;align-items:start;padding:34px 0;border-top:1px solid var(--line);margin-top:34px}
+.plat-row+.plat-row{margin-top:0}
+.shot{display:block;text-decoration:none;color:inherit}
+.shot img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.shot h3{margin-bottom:6px}
+.shot p{font-size:15px;color:var(--mute);margin-bottom:14px}
+.plat-row .grid{margin-top:0;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.plat-row .vid b{font-size:22px}
+@media(max-width:860px){.plat-row{grid-template-columns:1fr}}
+
+.cv .tag{color:var(--acc)}
+.cvgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:48px;margin-top:30px}
+.job{padding:18px 0;border-top:1px solid var(--line)}
+.job header{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:baseline}
+.job header span{color:var(--mute);font-size:15px}
+.job .co{color:var(--mute);font-size:15px;margin-top:2px}
+.job ul{margin:8px 0 0;padding-left:20px}
+.job li{margin-top:4px}
+.job li::marker{color:var(--acc)}
+.side h3{font-size:16px;margin:22px 0 8px}
+.side h3:first-child{margin-top:0}
+.side ul{list-style:none;margin:0;padding:0}
+.side li{padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
+@media(max-width:860px){.cvgrid{grid-template-columns:1fr}}
+
+.end{background:var(--navy);color:#eef1f5;padding:56px 0}
+.end .wrap{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:flex-end}
+.end h2{max-width:14ch}
+.end .mail{color:#fff}
+.end ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,auto);gap:8px 32px;font-size:15px}
+.end ul a{color:#cfd8e6}
+.note{font-size:13px;color:#9aa6b5;margin-top:28px}
+
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:26px 36px;margin-top:40px}
+.flow div{border-top:2px solid var(--acc);padding-top:12px}
+.flow b{display:block;font-size:13px;color:var(--acc);letter-spacing:.04em}
+.flow h3{font-size:19px;margin-top:2px}
+.flow p{font-size:15px;color:var(--mute);margin-top:4px}
+.dark{background:var(--navy);color:#eef1f5}.dark .tag{color:var(--acc)}.dark .head p{color:#cfd8e6}
+.script{display:grid;gap:14px;margin-top:34px}
+.line{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px;align-items:center;background:#ffffff0d;border-radius:12px;padding:12px}
+.line img{width:200px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}
+.line i{display:block;font-size:12px;letter-spacing:.06em;color:var(--acc);font-weight:600}
+.line q{display:block;font-size:19px;line-height:1.4;margin-top:2px;quotes:none}
+.line span{display:block;font-size:14px;color:#aab4c2;margin-top:4px}
+@media(max-width:600px){.line{grid-template-columns:1fr}.line img{width:100%}}
+.maps .grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px;margin-top:30px}
+.more div{border-top:1px solid var(--line);padding-top:14px}.more p{color:var(--mute);font-size:15px;margin-top:4px}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Lâm Mạnh Tùng</b><a href="#workflow">Workflow</a><a href="#explainers">3D explainers</a><a href="#maps">Map explainers</a><a href="#script">Script to screen</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero"><section><div class="wrap">
+<div>
+<h1>Lâm Mạnh Tùng</h1>
+<p class="role">AI Video Creator & Editor · faceless explainers, storytelling, short-form</p>
+<p class="sum">I turn scripts into faceless explainer videos: a scene plan for every line, AI-assisted visuals and 3D, English AI voice-over, pacing and sound, then I read the retention curve and fix the next video. My own channel, Built in Parts, passed 6 million Facebook views in its first 20 days, with no ads.</p>
+<div class="kpi"><div><b>6M+</b>Facebook views in 20 days, 52 Reels</div><div><b>2M</b>views on one 61-second explainer</div><div><b>55</b>3D explainers made solo in 20 days</div></div>
+<a class="mail" href="mailto:lamtung1404@gmail.com">lamtung1404@gmail.com</a>
+</div>
+<img src="../img/me.jpg" alt="Portrait of Lâm Mạnh Tùng" width="400" height="400">
+</div></section></header>
+
+<section class="aiw" id="workflow"><div class="wrap">
+<div class="head"><div><p class="tag">Workflow</p><h2>From a script to a finished explainer</h2></div>
+<p>The same steps on every video, with AI doing the repetitive parts and me making the calls.</p></div>
+<div class="flow">
+<div><b>01</b><h3>Scene breakdown</h3><p>Every narration line gets one visual job: what appears, what moves, where the camera is. The shot plan exists before the first frame.</p></div>
+<div><b>02</b><h3>AI-assisted visuals</h3><p>3D scenes built in Blender with AI-written code, Midjourney stills for concepts, animated maps in Google Earth Studio.</p></div>
+<div><b>03</b><h3>English AI voice-over</h3><p>ElevenLabs voice with a fixed direction style, so every hook lands the same way; word-level timestamps drive the cuts.</p></div>
+<div><b>04</b><h3>Edit and pacing</h3><p>The picture moves on the word it illustrates; sound effects are timed to each movement; burned-in captions.</p></div>
+<div><b>05</b><h3>Packaging</h3><p>Thumbnails and covers, titles, descriptions, and subtitles in Spanish, Portuguese, French, German and Italian.</p></div>
+<div><b>06</b><h3>Retention</h3><p>I read the second-by-second retention curve of every video and change hooks and pacing where viewers drop.</p></div>
+</div>
+</div></section>
+
+<section class="own" id="explainers"><div class="wrap">
+<div class="head"><div><p class="tag">Built in Parts · faceless 3D explainers, English</p><h2>One object, built line by line</h2></div>
+<p>Each video starts from a simple object and adds one part per sentence, each part fixing the problem the last line exposed. Script, 3D, voice, sound and edit by me, with AI in every step.</p></div>
+<div class="grid"><a class="vid" href="https://www.facebook.com/reel/29544522205178398" target="_blank" rel="noopener"><div class="pic"><i class="plat">Facebook</i><img src="../img/ep-026.jpg" alt="" loading="lazy"></div><b>2M <small>views</small></b><span>How a Christmas tree becomes a blizzard shelter</span><span class="open">Watch ↗</span></a><a class="vid" href="https://www.tiktok.com/@builtinparts/video/7719855402136980750" target="_blank" rel="noopener"><div class="pic"><i class="plat">TikTok</i><img src="../img/ep-115.jpg" alt="" loading="lazy"></div><b>1.3M <small>views</small></b><span>How a beam becomes a treehouse</span><span class="open">Watch ↗</span></a><a class="vid" href="https://www.facebook.com/reel/1488972150107144" target="_blank" rel="noopener"><div class="pic"><i class="plat">Facebook</i><img src="../img/ep-122.jpg" alt="" loading="lazy"></div><b>1.3M <small>views</small></b><span>How a hammock becomes a dry bed</span><span class="open">Watch ↗</span></a><a class="vid" href="https://www.instagram.com/reel/DhAcwfLSZGf/" target="_blank" rel="noopener"><div class="pic"><i class="plat">Instagram</i><img src="../img/ig-DhAcwfLSZGf.jpg" alt="" loading="lazy"></div><b>1M <small>views</small></b><span>How a beam becomes a treehouse</span><span class="open">Watch ↗</span></a><a class="vid" href="https://www.facebook.com/reel/1742830663938447" target="_blank" rel="noopener"><div class="pic"><i class="plat">Facebook</i><img src="../img/ep-056.jpg" alt="" loading="lazy"></div><b>596K <small>views</small></b><span>How a log becomes an all-night fire</span><span class="open">Watch ↗</span></a><a class="vid" href="https://www.tiktok.com/@builtinparts/video/7717829601426148622" target="_blank" rel="noopener"><div class="pic"><i class="plat">TikTok</i><img src="../img/ep-066.jpg" alt="" loading="lazy"></div><b>232.7K <small>views</small></b><span>How a tent survives a blizzard</span><span class="open">Watch ↗</span></a></div>
+<p class="links" style="margin-top:22px;font-size:15px;color:var(--mute)">Channels: <a href="https://www.facebook.com/BuiltInParts" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.youtube.com/channel/UC9wIjfzCv18pMr7PeSy8NKg" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.tiktok.com/@builtinparts" target="_blank" rel="noopener">TikTok</a> · <a href="https://www.instagram.com/oddglobe/" target="_blank" rel="noopener">Instagram</a>. Views read on each platform on 19 Dec 2026, rounded by the platforms.</p>
+</div></section>
+
+<section class="mxh maps" id="maps"><div class="wrap">
+<div class="head"><div><p class="tag">Map explainers · geography and history</p><h2>Animated maps that answer one question</h2></div>
+<p>Earlier work on the same channel: a question, a map that moves, and a narrated answer in under a minute.</p></div>
+<div class="grid"><a class="vid" href="https://www.instagram.com/reel/DeKDzalFF0N/" target="_blank" rel="noopener"><div class="pic"><i class="plat">Instagram</i><img src="img/holland.jpg" alt="" loading="lazy"></div><b>301K <small>views</small></b><span>Holland or the Netherlands?</span><span class="open">Watch ↗</span></a><a class="vid" href="https://www.youtube.com/shorts/p97dLqBeYyk" target="_blank" rel="noopener"><div class="pic"><i class="plat">YouTube</i><img src="img/sparta.jpg" alt="" loading="lazy"></div><b>154,809 <small>views</small></b><span>292 Spartans lay down their shields</span><span class="open">Watch ↗</span></a><a class="vid" href="https://www.instagram.com/reel/Ddy4_LPCVk6/" target="_blank" rel="noopener"><div class="pic"><i class="plat">Instagram</i><img src="img/kaliningrad.jpg" alt="" loading="lazy"></div><b>108K <small>views</small></b><span>Kaliningrad: Russia inside NATO</span><span class="open">Watch ↗</span></a><a class="vid" href="https://motionbyalvin.pages.dev/assets/riyadh.mp4" target="_blank" rel="noopener"><div class="pic"><i class="plat">Explainer</i><img src="img/riyadh.jpg" alt="" loading="lazy"></div><b>40 s <small>map video</small></b><span>How water reaches Riyadh</span><span class="open">Watch ↗</span></a><a class="vid" href="https://motionbyalvin.pages.dev/assets/new-york-erie.mp4" target="_blank" rel="noopener"><div class="pic"><i class="plat">Explainer</i><img src="img/new-york-erie.jpg" alt="" loading="lazy"></div><b>54 s <small>map video</small></b><span>New York and the Erie Canal</span><span class="open">Watch ↗</span></a><a class="vid" href="https://motionbyalvin.pages.dev/assets/atlantic-fall-line.mp4" target="_blank" rel="noopener"><div class="pic"><i class="plat">Explainer</i><img src="img/atlantic-fall-line.jpg" alt="" loading="lazy"></div><b>49 s <small>map video</small></b><span>The Atlantic Fall Line</span><span class="open">Watch ↗</span></a></div>
+</div></section>
+
+<section class="dark" id="script"><div class="wrap">
+<div class="head"><div><p class="tag">Script to screen</p><h2>One job per sentence</h2></div>
+<p>Four of the fourteen lines of the 2-million-view video. Each problem line is answered by one new part, and each line is written with the shot it calls for.</p></div>
+<div class="script"><div class="line"><img src="img/tree-1.jpg" alt="" loading="lazy"><div><i>Line 1 · PREMISE</i><q>If you crawl under a Christmas tree in a blizzard, you have a survival shelter.</q><span>Frame 0: the whole tree in the storm, a figure crawling in under the branches.</span></div></div><div class="line"><img src="img/tree-2.jpg" alt="" loading="lazy"><div><i>Line 3 · FIX</i><q>So, you dig down by the trunk, and the storm blows overhead.</q><span>Cut-away: a pit opens beside the trunk; line 4 names it, TREE PIT.</span></div></div><div class="line"><img src="img/tree-3.jpg" alt="" loading="lazy"><div><i>Line 8 · FIX</i><q>So, you lay a raft of fresh-cut logs, and the fire rides on top.</q><span>Green logs go down under the fire so it stops sinking into its meltwater.</span></div></div><div class="line"><img src="img/tree-4.jpg" alt="" loading="lazy"><div><i>Line 10 · FIX</i><q>So, you build the fire again out past the branches, with nothing overhead.</q><span>The fire moves out from under the snow-loaded branches.</span></div></div></div>
+</div></section>
+
+<section><div class="wrap">
+<div class="head"><div><p class="tag">Also</p><h2>Other video work</h2></div></div>
+<div class="more">
+<div><h3>Quán Gánh restaurant chain · Media, 08/2026 – now</h3><p>Daily short videos for two TikTok channels and a Facebook page: 197 posts, about 237,000 views. AI reviews and grades the raw clips so edits start from the best takes.</p></div>
+<div><h3>G-Empire Land · Sales &amp; Marketing, 06/2022 – 01/2026</h3><p>Wrote, presented, shot and edited vertical videos for luxury real-estate projects (The Nelson, The Manor Central Park).</p></div>
+<div><h3>Tools</h3><p>Blender, CapCut, Adobe After Effects, Google Earth Studio. AI: ElevenLabs (voice and transcription), Midjourney, Claude, ChatGPT.</p></div>
+<div><h3>Languages</h3><p>Vietnamese (native). English: I write and direct the English scripts and voice-overs of my channel.</p></div>
+</div>
+<p style="margin-top:26px;font-size:15px;color:var(--mute)">Full portfolio in Vietnamese: <a href="../" style="color:var(--acc);font-weight:600">lamtung1404-lab.github.io/portfolio</a></p>
+</div></section>
+
+<footer class="end" id="contact"><div class="wrap">
+<div><h2>Thank you for watching</h2><a class="mail" href="mailto:lamtung1404@gmail.com">lamtung1404@gmail.com</a></div>
+<ul><li><a href="tel:0918237568">0918 237 568</a></li><li><a href="https://www.youtube.com/channel/UC9wIjfzCv18pMr7PeSy8NKg" target="_blank" rel="noopener">YouTube Built in Parts</a></li><li><a href="https://www.facebook.com/BuiltInParts" target="_blank" rel="noopener">Facebook Built in Parts</a></li><li><a href="https://www.tiktok.com/@builtinparts" target="_blank" rel="noopener">TikTok @builtinparts</a></li><li><a href="https://www.instagram.com/oddglobe/" target="_blank" rel="noopener">Instagram @oddglobe</a></li><li><a href="https://motionbyalvin.pages.dev/" target="_blank" rel="noopener">motionbyalvin.pages.dev</a></li></ul>
+</div></footer>
+</body>
+</html>
